@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bezawit Kassahun | Portfolio</title>
+  <style>
+    /* BASIC RESET */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: rgb(238, 193, 137); 
+      color: #d4c6c6;
+      line-height: 1.5;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 5%;
+      background-color:#666;
+      border-bottom: 2px solid #38bdf8;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .logo {
+      font-size: 1.2rem;
+      font-weight: bold;
+      letter-spacing: 1px;
+      color: #5cb663;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #1e1f1e;
+      margin-left: 15px;
+      font-size: 0.9rem;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #85aab9;
+    }
+
+    
+    .hero {
+      padding: 80px 10%;
+      text-align: center;
+      background: linear-gradient(to bottom, #dfd156, #4d4949);
+    }
+
+    .hero-box {
+      max-width: 700px;      margin: 0 auto;
+      background: #555052;
+      padding: 40px 30px;
+      border-radius: 10px;
+      border: 1px solid #994848;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    #role-text {
+      color: #38bdf8;
+      font-weight: 400;
+      font-size: 1.4rem;
+      margin-bottom: 20px;
+      min-height: 1.6em;
+    }
+
+    .btn-group {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 20px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 25px;
+      background: #38bdf8;
+      color: #202020;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn.secondary {
+      background: transparent;
+      color: #7979e2;
+      border: 1px solid #38bdf8;
+    }
+
+    .btn:hover {
+      background: #0ea5e9;
+      transform: translateY(-2px);
+      color: #c51010;
+    }
+
+    
+    section {
+      padding: 60px 10%;
+    }
+    .section-heading{
+        color: #1e1e1e;
+    }
+    .me{
+        color: #1e1e1e;
+    }
+
+    h2.section-heading {
+      border-left: 4px solid #252525;
+      padding-left: 15px;
+      margin-bottom: 30px;
+      font-size: 1.8rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: #1a1a1a;
+      padding: 25px;
+      border-radius: 8px;
+      border-bottom: 3px solid #333;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      border-bottom-color: #38bdf8;
+      background: #1e1e1e;
+    }
+
+    .card h3 {
+      color: #38bdf8;
+      margin-bottom: 12px;
+    }
+
+    .status-tag {
+      background: #0369a1;
+      color: white;
+      padding: 3px 10px;
+      font-size: 0.75rem;
+      border-radius: 20px;
+      display: inline-block;
+      margin-bottom: 10px;
+    }
+
+    .contact-area {
+      text-align: center;
+      background: #1a1a1a;
+      padding: 50px;
+      border-radius: 15px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px;
+      font-size: 0.8rem;
+      color: #666;
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 2rem; }
+      nav { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">BEZAWIT</div>
+    <nav>
+      <a href="#about">About Me</a>
+      <a href="#projects">My Work</a>
+      <a href="#contact">Say Hello</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-box">
+      <h1>Bezawit Kassahun</h1>
+      <h2 id="role-text">ICT Club Vice President</h2>
+      <p>
+        I am a Grade 11 student at Don Bosco. I love to coding and I also help other students in coding.
+      </p>
+      <div class="btn-group">
+        <a href="#contact" class="btn">Get In Touch</a>
+        <a href="https://github.com/beza-kd" target="_blank" class="btn secondary">My GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2 class="section-heading">About Me</h2>
+    <p class="me">
+      I am the <strong>Vice President and Teacher of the ICT Club</strong> at my school. 
+      I teach HTML, CSS, and JavaScript to . I started learning by myself and now I enjoy 
+      building projects that can help people in my community.
+    </p>
+  </section>
+
+  <section id="projects">
+    <h2 class="section-heading">What I'm Doing</h2>
+    <div class="grid">
+      
+      <div class="card">
+        <span class="status-tag">Working on it</span>
+        <h3>School Portal</h3>
+        <p>I am building a website for my school so all students can find news and study materials in one place.</p>
+      </div>
+
+      <div class="card">
+        <span class="status-tag">Finished</span>
+        <h3>Calendar Converter</h3>
+        <p>A tool I made with JavaScript to change Ethiopian dates to Gregorian dates. It was a good challenge!</p>
+      </div>
+
+      <div class="card">
+        <span class="status-tag">Science Fair</span>
+        <h3>The starch Project</h3>
+        <p>I won 2nd Place in Addis Ababa for my project about making biodegradable plastic using starch.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="contact-area">
+      <h2 style="margin-bottom: 15px;">Let's Connect</h2>
+      <p style="margin-bottom: 25px; color: #94a3b8;">
+        If you want to talk about coding, my projects, or our ICT club,<br>  Click below to copy my email!
+      </p>
+      <div class="btn-group">
+        <div class="btn-group">
+        <button onclick="copyEmail()" id="copyBtn" class="btn">
+          witbeza44@gmail.com 
+        </button>
+        <a href="https://github.com/beza-kd" target="_blank" class="btn secondary">follow me GitHub </a>
+      </div>
+    </div>
+  </section>
+  
+
+<footer>
+    <p> 2026</p>
+  </footer>
+
+  <script>
+    // 1. THIS PART SWAPS MY  TITLES
+    const roles = ["ICT Club Vice President", "ICT Club Teacher", "Student"];
+    let index = 0;
+    const textElement = document.getElementById("role-text");
+
+    function changeRole() {
+      index = (index + 1) % roles.length;
+      textElement.textContent = roles[index];
+    }
+    setInterval(changeRole, 3000);
+
+    //  THIS PART COPIES my EMAIL
+    function copyEmail() {
+      const email = "witbeza44@gmail.com";
+      const btn = document.getElementById("copyBtn");
+
+      // This part tells the browser to copy the text
+      navigator.clipboard.writeText(email).then(() => {
+        // Change button to show it worked
+        btn.textContent = "Copied!";
+        btn.style.background = "#22c55e"; 
+
+        // Change it back to normal after 2 seconds
+        setTimeout(() => {
+          btn.textContent = "witbeza44@gmail.com";
+          btn.style.background = "#38bdf8"; // Turns back to Blue
+        }, 2000);
+      });
+    }
+  </script>
+
+</body>
+</html>
